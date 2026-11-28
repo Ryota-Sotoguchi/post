@@ -1,13 +1,8 @@
 {
-  "next_seq": 465,
+  "next_seq": 467,
   "series_count": 20,
-  "series": {
-    "format": "versus",
-    "angle": "",
-    "number": 20,
-    "position": 6
-  },
-  "between": 0,
+  "series": null,
+  "between": 4,
   "one_offs": 76,
   "cursors": {
     "gallery": 20,
@@ -19,7 +14,7 @@
     "manual": 95,
     "compat": 95,
     "remedy": 64,
-    "versus": 30
+    "versus": 32
   },
   "extra_topics": {
     "gallery": [],
