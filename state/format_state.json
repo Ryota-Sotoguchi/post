@@ -1,17 +1,22 @@
 {
-  "next_seq": 470,
-  "series_count": 20,
-  "series": null,
-  "between": 1,
-  "one_offs": 79,
+  "next_seq": 472,
+  "series_count": 21,
+  "series": {
+    "format": "manual",
+    "angle": "お金",
+    "number": 21,
+    "position": 1
+  },
+  "between": 0,
+  "one_offs": 80,
   "cursors": {
     "gallery": 21,
-    "ranking": 20,
+    "ranking": 21,
     "quiz": 9,
     "chat": 9,
     "landmine": 10,
     "roles": 10,
-    "manual": 95,
+    "manual": 96,
     "compat": 95,
     "remedy": 64,
     "versus": 32
