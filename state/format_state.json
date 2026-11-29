@@ -1,11 +1,11 @@
 {
-  "next_seq": 475,
+  "next_seq": 477,
   "series_count": 21,
   "series": {
     "format": "manual",
     "angle": "お金",
     "number": 21,
-    "position": 4
+    "position": 6
   },
   "between": 0,
   "one_offs": 80,
@@ -16,7 +16,7 @@
     "chat": 9,
     "landmine": 10,
     "roles": 10,
-    "manual": 99,
+    "manual": 101,
     "compat": 95,
     "remedy": 64,
     "versus": 32
