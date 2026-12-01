@@ -1,23 +1,23 @@
 {
-  "next_seq": 486,
-  "series_count": 21,
+  "next_seq": 497,
+  "series_count": 22,
   "series": {
-    "format": "manual",
-    "angle": "お金",
-    "number": 21,
-    "position": 14
+    "format": "compat",
+    "angle": "恋愛",
+    "number": 22,
+    "position": 4
   },
   "between": 0,
-  "one_offs": 80,
+  "one_offs": 84,
   "cursors": {
     "gallery": 21,
     "ranking": 21,
-    "quiz": 9,
-    "chat": 9,
-    "landmine": 10,
-    "roles": 10,
-    "manual": 109,
-    "compat": 95,
+    "quiz": 10,
+    "chat": 10,
+    "landmine": 11,
+    "roles": 11,
+    "manual": 111,
+    "compat": 99,
     "remedy": 64,
     "versus": 32
   },
