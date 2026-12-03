@@ -2029,6 +2029,55 @@
       "publish_id": "p_inbox_url~v2.7711831693295978503",
       "posted_at": "2026-11-24T20:06:05+00:00",
       "status": "SENT"
+    },
+    {
+      "key": "posts/00251-landmine",
+      "title": "MBTI別・地雷を踏む褒め方",
+      "publish_id": "p_inbox_url~v2.7715201444055418901",
+      "posted_at": "2026-12-03T22:02:11+00:00",
+      "status": "SENT"
+    },
+    {
+      "key": "posts/00252-roles",
+      "title": "グループ旅行の計画での役割16タイプ",
+      "publish_id": "p_inbox_url~v2.7715201470844618772",
+      "posted_at": "2026-12-03T22:02:22+00:00",
+      "status": "SENT"
+    },
+    {
+      "key": "posts/00253-gallery",
+      "title": "好きバレした時の16タイプ",
+      "publish_id": "p_inbox_url~v2.7715201543540148245",
+      "posted_at": "2026-12-03T22:02:32+00:00",
+      "status": "SENT"
+    },
+    {
+      "key": "posts/00254-ranking",
+      "title": "人見知りが激しいタイプランキング",
+      "publish_id": "p_inbox_url~v2.7715201590437414964",
+      "posted_at": "2026-12-03T22:02:44+00:00",
+      "status": "SENT"
+    },
+    {
+      "key": "posts/00255-manual",
+      "title": "INTJの取扱説明書【友達編】",
+      "publish_id": "p_inbox_url~v2.7715201591477012501",
+      "posted_at": "2026-12-03T22:02:54+00:00",
+      "status": "SENT"
+    },
+    {
+      "key": "posts/00256-manual",
+      "title": "INTPの取扱説明書【友達編】",
+      "publish_id": "p_inbox_url~v2.7715201639631833109",
+      "posted_at": "2026-12-03T22:03:05+00:00",
+      "status": "SENT"
+    },
+    {
+      "key": "posts/00257-manual",
+      "title": "ENTJの取扱説明書【友達編】",
+      "publish_id": "p_inbox_url~v2.7715201729360365620",
+      "posted_at": "2026-12-03T22:03:16+00:00",
+      "status": "SENT"
     }
   ]
 }
