@@ -1,11 +1,11 @@
 {
-  "next_seq": 524,
+  "next_seq": 527,
   "series_count": 23,
   "series": {
     "format": "remedy",
     "angle": "やる気が出ない日",
     "number": 23,
-    "position": 11
+    "position": 14
   },
   "between": 0,
   "one_offs": 88,
@@ -18,7 +18,7 @@
     "roles": 11,
     "manual": 111,
     "compat": 111,
-    "remedy": 75,
+    "remedy": 78,
     "versus": 32
   },
   "extra_topics": {
