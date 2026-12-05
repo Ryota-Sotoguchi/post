@@ -1,24 +1,19 @@
 {
-  "next_seq": 527,
+  "next_seq": 532,
   "series_count": 23,
-  "series": {
-    "format": "remedy",
-    "angle": "やる気が出ない日",
-    "number": 23,
-    "position": 14
-  },
-  "between": 0,
-  "one_offs": 88,
+  "series": null,
+  "between": 1,
+  "one_offs": 91,
   "cursors": {
-    "gallery": 22,
+    "gallery": 23,
     "ranking": 22,
     "quiz": 11,
     "chat": 11,
-    "landmine": 11,
-    "roles": 11,
+    "landmine": 12,
+    "roles": 12,
     "manual": 111,
     "compat": 111,
-    "remedy": 78,
+    "remedy": 80,
     "versus": 32
   },
   "extra_topics": {
