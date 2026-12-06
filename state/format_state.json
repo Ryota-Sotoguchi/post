@@ -1,17 +1,22 @@
 {
-  "next_seq": 542,
-  "series_count": 24,
-  "series": null,
-  "between": 3,
-  "one_offs": 93,
+  "next_seq": 547,
+  "series_count": 25,
+  "series": {
+    "format": "manual",
+    "angle": "ストレス",
+    "number": 25,
+    "position": 2
+  },
+  "between": 0,
+  "one_offs": 96,
   "cursors": {
     "gallery": 23,
     "ranking": 23,
     "quiz": 12,
-    "chat": 11,
-    "landmine": 12,
-    "roles": 12,
-    "manual": 111,
+    "chat": 12,
+    "landmine": 13,
+    "roles": 13,
+    "manual": 113,
     "compat": 111,
     "remedy": 80,
     "versus": 40
@@ -21,7 +26,18 @@
     "ranking": [],
     "quiz": [],
     "chat": [],
-    "landmine": [],
+    "landmine": [
+      "瞬時に冷める一言を言われたら",
+      "褒めてるつもりで傷つける一言",
+      "仕事意欲が消える一言を聞くと",
+      "恋心が終わる一言を言われたら",
+      "励ましの皮を被った刺す一言",
+      "家族に言われて堪える一言がある",
+      "友達に言われ距離ができる一言",
+      "初対面で場を凍らせる一言を聞くと",
+      "努力を水にするような一言を言われる",
+      "上司に言われると萎える一言がある"
+    ],
     "roles": []
   }
 }
