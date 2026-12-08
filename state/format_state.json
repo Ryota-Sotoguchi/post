@@ -1,18 +1,23 @@
 {
-  "next_seq": 564,
-  "series_count": 25,
-  "series": null,
-  "between": 1,
-  "one_offs": 99,
+  "next_seq": 567,
+  "series_count": 26,
+  "series": {
+    "format": "compat",
+    "angle": "友達",
+    "number": 26,
+    "position": 2
+  },
+  "between": 0,
+  "one_offs": 100,
   "cursors": {
     "gallery": 24,
     "ranking": 24,
     "quiz": 13,
-    "chat": 12,
+    "chat": 13,
     "landmine": 13,
     "roles": 13,
     "manual": 127,
-    "compat": 111,
+    "compat": 113,
     "remedy": 80,
     "versus": 40
   },
