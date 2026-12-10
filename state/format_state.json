@@ -1,19 +1,24 @@
 {
-  "next_seq": 584,
-  "series_count": 26,
-  "series": null,
-  "between": 1,
-  "one_offs": 103,
+  "next_seq": 587,
+  "series_count": 27,
+  "series": {
+    "format": "remedy",
+    "angle": "人間関係に疲れた日",
+    "number": 27,
+    "position": 2
+  },
+  "between": 0,
+  "one_offs": 104,
   "cursors": {
     "gallery": 25,
-    "ranking": 24,
+    "ranking": 25,
     "quiz": 13,
     "chat": 13,
     "landmine": 14,
     "roles": 14,
     "manual": 127,
     "compat": 127,
-    "remedy": 80,
+    "remedy": 82,
     "versus": 40
   },
   "extra_topics": {
