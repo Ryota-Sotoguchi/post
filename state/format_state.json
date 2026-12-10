@@ -1,16 +1,16 @@
 {
-  "next_seq": 582,
+  "next_seq": 584,
   "series_count": 26,
   "series": null,
-  "between": 3,
-  "one_offs": 101,
+  "between": 1,
+  "one_offs": 103,
   "cursors": {
-    "gallery": 24,
+    "gallery": 25,
     "ranking": 24,
     "quiz": 13,
     "chat": 13,
     "landmine": 14,
-    "roles": 13,
+    "roles": 14,
     "manual": 127,
     "compat": 127,
     "remedy": 80,
@@ -33,6 +33,17 @@
       "努力を水にするような一言を言われる",
       "上司に言われると萎える一言がある"
     ],
-    "roles": []
+    "roles": [
+      "オンライン会議",
+      "結婚式二次会",
+      "合宿の夜",
+      "PTA集まり",
+      "ゲーム大会",
+      "同窓会の再会",
+      "ボランティア現場",
+      "カラオケボックス",
+      "サークル新歓",
+      "花見の場所取り"
+    ]
   }
 }
