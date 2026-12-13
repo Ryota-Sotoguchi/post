@@ -1,11 +1,11 @@
 {
-  "next_seq": 607,
+  "next_seq": 612,
   "series_count": 28,
   "series": {
     "format": "versus",
     "angle": "",
     "number": 28,
-    "position": 2
+    "position": 7
   },
   "between": 0,
   "one_offs": 108,
@@ -19,7 +19,7 @@
     "manual": 127,
     "compat": 127,
     "remedy": 96,
-    "versus": 42
+    "versus": 47
   },
   "extra_topics": {
     "gallery": [],
