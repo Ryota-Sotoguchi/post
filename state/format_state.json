@@ -1,7 +1,12 @@
 {
-  "next_seq": 617,
-  "series_count": 28,
-  "series": null,
+  "next_seq": 619,
+  "series_count": 29,
+  "series": {
+    "format": "manual",
+    "angle": "基本",
+    "number": 29,
+    "position": 2
+  },
   "between": 0,
   "one_offs": 112,
   "cursors": {
@@ -11,7 +16,7 @@
     "chat": 15,
     "landmine": 15,
     "roles": 15,
-    "manual": 127,
+    "manual": 129,
     "compat": 127,
     "remedy": 96,
     "versus": 48
