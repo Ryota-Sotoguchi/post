@@ -1,11 +1,11 @@
 {
-  "next_seq": 619,
+  "next_seq": 622,
   "series_count": 29,
   "series": {
     "format": "manual",
     "angle": "基本",
     "number": 29,
-    "position": 2
+    "position": 5
   },
   "between": 0,
   "one_offs": 112,
@@ -16,7 +16,7 @@
     "chat": 15,
     "landmine": 15,
     "roles": 15,
-    "manual": 129,
+    "manual": 132,
     "compat": 127,
     "remedy": 96,
     "versus": 48
