@@ -1,7 +1,12 @@
 {
-  "next_seq": 657,
-  "series_count": 30,
-  "series": null,
+  "next_seq": 659,
+  "series_count": 31,
+  "series": {
+    "format": "remedy",
+    "angle": "疲れた日",
+    "number": 31,
+    "position": 2
+  },
   "between": 0,
   "one_offs": 120,
   "cursors": {
@@ -13,7 +18,7 @@
     "roles": 17,
     "manual": 143,
     "compat": 143,
-    "remedy": 96,
+    "remedy": 98,
     "versus": 48
   },
   "extra_topics": {
