@@ -1,11 +1,11 @@
 {
-  "next_seq": 662,
+  "next_seq": 664,
   "series_count": 31,
   "series": {
     "format": "remedy",
     "angle": "疲れた日",
     "number": 31,
-    "position": 5
+    "position": 7
   },
   "between": 0,
   "one_offs": 120,
@@ -18,7 +18,7 @@
     "roles": 17,
     "manual": 143,
     "compat": 143,
-    "remedy": 101,
+    "remedy": 103,
     "versus": 48
   },
   "extra_topics": {
