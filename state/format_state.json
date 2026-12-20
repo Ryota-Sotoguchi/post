@@ -1,25 +1,20 @@
 {
-  "next_seq": 684,
+  "next_seq": 687,
   "series_count": 32,
-  "series": {
-    "format": "versus",
-    "angle": "",
-    "number": 32,
-    "position": 7
-  },
-  "between": 0,
-  "one_offs": 124,
+  "series": null,
+  "between": 2,
+  "one_offs": 126,
   "cursors": {
     "gallery": 28,
     "ranking": 28,
     "quiz": 17,
     "chat": 17,
-    "landmine": 17,
-    "roles": 17,
+    "landmine": 18,
+    "roles": 18,
     "manual": 143,
     "compat": 143,
     "remedy": 112,
-    "versus": 55
+    "versus": 56
   },
   "extra_topics": {
     "gallery": [],
