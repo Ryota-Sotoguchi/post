@@ -1,11 +1,11 @@
 {
-  "next_seq": 697,
+  "next_seq": 699,
   "series_count": 33,
   "series": {
     "format": "manual",
     "angle": "恋愛",
     "number": 33,
-    "position": 8
+    "position": 10
   },
   "between": 0,
   "one_offs": 128,
@@ -16,7 +16,7 @@
     "chat": 17,
     "landmine": 18,
     "roles": 18,
-    "manual": 151,
+    "manual": 153,
     "compat": 143,
     "remedy": 112,
     "versus": 56
