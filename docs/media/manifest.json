@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:10:24+00:00",
+  "generated_at": "2026-12-23T11:17:31+00:00",
   "base_url": "https://ryota-sotoguchi.github.io/post/media",
   "posts": [
     {
@@ -8691,100 +8691,239 @@
       ]
     },
     {
-      "key": "posts/L0040-manual",
+      "key": "posts/00704-manual",
       "theme": "manual",
-      "title": "ISTPが本気で心を許したサイン",
-      "description": "盛り上がりじゃない。ISTPは“安心の出し方”で心を許す\n\n当てはまったら保存して、その人に送ってみて\n\n#MBTI #mbti診断 #16personalities #性格診断 #取扱説明書 #ISTP",
+      "title": "ESFPの取扱説明書【恋愛編】",
+      "description": "ESFPと仲良くなりたい人は保存必須。\n\n当てはまったら保存して、その人に送ってみて\n\n#MBTI #mbti診断 #16personalities #性格診断 #取扱説明書 #恋愛 #ESFP",
       "images": [
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0040-manual/01.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0040-manual/02.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0040-manual/03.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0040-manual/04.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0040-manual/05.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0040-manual/06.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0040-manual/07.jpg"
-      ],
-      "filler": true
+        "https://ryota-sotoguchi.github.io/post/media/posts/00704-manual/01.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00704-manual/02.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00704-manual/03.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00704-manual/04.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00704-manual/05.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00704-manual/06.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00704-manual/07.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00704-manual/08.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00704-manual/09.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00704-manual/10.jpg"
+      ]
     },
     {
-      "key": "posts/L0041-manual",
-      "theme": "manual",
-      "title": "ISFPが本気で心を許したサイン",
-      "description": "見逃さないで。ISFPっぽい人は“盛り上がり”より『安心の出し方』で本気を見せる\n\n当てはまったら保存して、その人に送ってみて\n\n#MBTI #mbti診断 #16personalities #性格診断 #取扱説明書 #ISFP",
+      "key": "posts/00705-quiz",
+      "theme": "quiz",
+      "title": "断る時の一言、どのタイプ？",
+      "description": "断る時の一言、何問当てられる？\n\n何問正解できた？コメントで点数を教えて\n\n#MBTI #mbti診断 #16personalities #性格診断 #心理テスト #クイズ #16タイプ #INTJ #INTP #ENTJ",
       "images": [
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0041-manual/01.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0041-manual/02.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0041-manual/03.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0041-manual/04.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0041-manual/05.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0041-manual/06.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0041-manual/07.jpg"
-      ],
-      "filler": true
+        "https://ryota-sotoguchi.github.io/post/media/posts/00705-quiz/01.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00705-quiz/02.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00705-quiz/03.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00705-quiz/04.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00705-quiz/05.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00705-quiz/06.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00705-quiz/07.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00705-quiz/08.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00705-quiz/09.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00705-quiz/10.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00705-quiz/11.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00705-quiz/12.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00705-quiz/13.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00705-quiz/14.jpg"
+      ]
     },
     {
-      "key": "posts/L0042-manual",
-      "theme": "manual",
-      "title": "ESTPが本気で心を許したサイン",
-      "description": "ESTPが本気で心を許すとき、盛り上がりじゃなく“安心の出し方”でわかる。これ、覚えておいて。\n\n当てはまったら保存して、その人に送ってみて\n\n#MBTI #mbti診断 #16personalities #性格診断 #取扱説明書 #ESTP",
+      "key": "posts/00707-chat",
+      "theme": "chat",
+      "title": "『ちょっと相談がある』と送られた時の返信16タイプ",
+      "description": "『ちょっと相談がある』と送られた時、あなたはどう返す？\n\n自分ならどう返す？そのままコピーして使ってね\n\n#MBTI #mbti診断 #16personalities #性格診断 #LINE #返信 #16タイプ #INFP #INFJ #ENFP #INTJ",
       "images": [
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0042-manual/01.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0042-manual/02.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0042-manual/03.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0042-manual/04.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0042-manual/05.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0042-manual/06.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0042-manual/07.jpg"
-      ],
-      "filler": true
+        "https://ryota-sotoguchi.github.io/post/media/posts/00707-chat/01.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00707-chat/02.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00707-chat/03.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00707-chat/04.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00707-chat/05.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00707-chat/06.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00707-chat/07.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00707-chat/08.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00707-chat/09.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00707-chat/10.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00707-chat/11.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00707-chat/12.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00707-chat/13.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00707-chat/14.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00707-chat/15.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00707-chat/16.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00707-chat/17.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00707-chat/18.jpg"
+      ]
     },
     {
-      "key": "posts/L0043-manual",
-      "theme": "manual",
-      "title": "ESFPが本気で心を許したサイン",
-      "description": "ESFPが心を許すと、盛り上がりより『安心』で止まることが多い\n\n当てはまったら保存して、その人に送ってみて\n\n#MBTI #mbti診断 #16personalities #性格診断 #取扱説明書 #ESFP",
+      "key": "posts/00708-landmine",
+      "theme": "landmine",
+      "title": "MBTI別・友達に言われ距離ができる一言",
+      "description": "友達に言われ距離ができる一言、心当たりある？\n\n言われたことある？心当たりのある人に送ってみて\n\n#MBTI #mbti診断 #16personalities #性格診断 #地雷 #あるある #16タイプ #INFP #INFJ #ENFP #INTJ",
       "images": [
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0043-manual/01.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0043-manual/02.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0043-manual/03.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0043-manual/04.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0043-manual/05.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0043-manual/06.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0043-manual/07.jpg"
-      ],
-      "filler": true
+        "https://ryota-sotoguchi.github.io/post/media/posts/00708-landmine/01.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00708-landmine/02.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00708-landmine/03.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00708-landmine/04.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00708-landmine/05.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00708-landmine/06.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00708-landmine/07.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00708-landmine/08.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00708-landmine/09.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00708-landmine/10.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00708-landmine/11.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00708-landmine/12.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00708-landmine/13.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00708-landmine/14.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00708-landmine/15.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00708-landmine/16.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00708-landmine/17.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00708-landmine/18.jpg"
+      ]
     },
     {
-      "key": "posts/L0044-manual",
-      "theme": "manual",
-      "title": "INTJが脈ありの時にする行動",
-      "description": "会話じゃ分からない。行動で見抜け—INTJの脈ありはここだけ注目して。\n\n当てはまったら保存して、その人に送ってみて\n\n#MBTI #mbti診断 #16personalities #性格診断 #取扱説明書 #恋愛 #INTJ",
+      "key": "posts/00709-roles",
+      "theme": "roles",
+      "title": "同窓会の再会での役割16タイプ",
+      "description": "同窓会の再会、あなたはどの役割？\n\n自分と友達、どの役割だった？\n\n#MBTI #mbti診断 #16personalities #性格診断 #役割 #グループ #16タイプ #INFP #INFJ #ENFP #INTJ",
       "images": [
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0044-manual/01.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0044-manual/02.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0044-manual/03.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0044-manual/04.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0044-manual/05.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0044-manual/06.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0044-manual/07.jpg"
-      ],
-      "filler": true
+        "https://ryota-sotoguchi.github.io/post/media/posts/00709-roles/01.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00709-roles/02.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00709-roles/03.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00709-roles/04.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00709-roles/05.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00709-roles/06.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00709-roles/07.jpg"
+      ]
     },
     {
-      "key": "posts/L0045-manual",
-      "theme": "manual",
-      "title": "INTPが脈ありの時にする行動",
-      "description": "会話で判断しないで。INTPの脈ありは“行動”に出る。\n\n当てはまったら保存して、その人に送ってみて\n\n#MBTI #mbti診断 #16personalities #性格診断 #取扱説明書 #恋愛 #INTP",
+      "key": "posts/00710-compat",
+      "theme": "compat",
+      "title": "INTJと相性がいいタイプ【家族】",
+      "description": "INTJと家族で一番うまくいくのは？\n\n相手のタイプと照らし合わせてみて\n\n#MBTI #mbti診断 #16personalities #性格診断 #相性 #相性診断 #INTJ #ENFP",
       "images": [
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0045-manual/01.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0045-manual/02.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0045-manual/03.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0045-manual/04.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0045-manual/05.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0045-manual/06.jpg",
-        "https://ryota-sotoguchi.github.io/post/media/posts/L0045-manual/07.jpg"
-      ],
-      "filler": true
+        "https://ryota-sotoguchi.github.io/post/media/posts/00710-compat/01.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00710-compat/02.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00710-compat/03.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00710-compat/04.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00710-compat/05.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00710-compat/06.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00710-compat/07.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00710-compat/08.jpg"
+      ]
+    },
+    {
+      "key": "posts/00711-compat",
+      "theme": "compat",
+      "title": "INTPと相性がいいタイプ【家族】",
+      "description": "INTPと家族で一番うまくいくのは？\n\n相手のタイプと照らし合わせてみて\n\n#MBTI #mbti診断 #16personalities #性格診断 #相性 #相性診断 #INTP #ENTJ",
+      "images": [
+        "https://ryota-sotoguchi.github.io/post/media/posts/00711-compat/01.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00711-compat/02.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00711-compat/03.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00711-compat/04.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00711-compat/05.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00711-compat/06.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00711-compat/07.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00711-compat/08.jpg"
+      ]
+    },
+    {
+      "key": "posts/00712-compat",
+      "theme": "compat",
+      "title": "ENTJと相性がいいタイプ【家族】",
+      "description": "ENTJと家族で一番うまくいくのは？\n\n相手のタイプと照らし合わせてみて\n\n#MBTI #mbti診断 #16personalities #性格診断 #相性 #相性診断 #ENTJ #INTP",
+      "images": [
+        "https://ryota-sotoguchi.github.io/post/media/posts/00712-compat/01.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00712-compat/02.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00712-compat/03.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00712-compat/04.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00712-compat/05.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00712-compat/06.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00712-compat/07.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00712-compat/08.jpg"
+      ]
+    },
+    {
+      "key": "posts/00713-compat",
+      "theme": "compat",
+      "title": "ENTPと相性がいいタイプ【家族】",
+      "description": "ENTPと家族で一番うまくいくのは？\n\n相手のタイプと照らし合わせてみて\n\n#MBTI #mbti診断 #16personalities #性格診断 #相性 #相性診断 #ENTP #INFJ",
+      "images": [
+        "https://ryota-sotoguchi.github.io/post/media/posts/00713-compat/01.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00713-compat/02.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00713-compat/03.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00713-compat/04.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00713-compat/05.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00713-compat/06.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00713-compat/07.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00713-compat/08.jpg"
+      ]
+    },
+    {
+      "key": "posts/00714-compat",
+      "theme": "compat",
+      "title": "INFJと相性がいいタイプ【家族】",
+      "description": "INFJと家族で一番うまくいくのは？\n\n相手のタイプと照らし合わせてみて\n\n#MBTI #mbti診断 #16personalities #性格診断 #相性 #相性診断 #INFJ #ENFP",
+      "images": [
+        "https://ryota-sotoguchi.github.io/post/media/posts/00714-compat/01.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00714-compat/02.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00714-compat/03.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00714-compat/04.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00714-compat/05.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00714-compat/06.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00714-compat/07.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00714-compat/08.jpg"
+      ]
+    },
+    {
+      "key": "posts/00715-compat",
+      "theme": "compat",
+      "title": "INFPと相性がいいタイプ【家族】",
+      "description": "INFPと家族で一番うまくいくのは？\n\n相手のタイプと照らし合わせてみて\n\n#MBTI #mbti診断 #16personalities #性格診断 #相性 #相性診断 #INFP #ENFJ",
+      "images": [
+        "https://ryota-sotoguchi.github.io/post/media/posts/00715-compat/01.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00715-compat/02.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00715-compat/03.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00715-compat/04.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00715-compat/05.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00715-compat/06.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00715-compat/07.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00715-compat/08.jpg"
+      ]
+    },
+    {
+      "key": "posts/00716-compat",
+      "theme": "compat",
+      "title": "ENFJと相性がいいタイプ【家族】",
+      "description": "ENFJと家族で一番うまくいくのは？\n\n相手のタイプと照らし合わせてみて\n\n#MBTI #mbti診断 #16personalities #性格診断 #相性 #相性診断 #ENFJ #INFP",
+      "images": [
+        "https://ryota-sotoguchi.github.io/post/media/posts/00716-compat/01.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00716-compat/02.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00716-compat/03.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00716-compat/04.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00716-compat/05.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00716-compat/06.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00716-compat/07.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00716-compat/08.jpg"
+      ]
+    },
+    {
+      "key": "posts/00717-compat",
+      "theme": "compat",
+      "title": "ENFPと相性がいいタイプ【家族】",
+      "description": "ENFPと家族で一番うまくいくのは？\n\n相手のタイプと照らし合わせてみて\n\n#MBTI #mbti診断 #16personalities #性格診断 #相性 #相性診断 #ENFP #INFJ",
+      "images": [
+        "https://ryota-sotoguchi.github.io/post/media/posts/00717-compat/01.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00717-compat/02.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00717-compat/03.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00717-compat/04.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00717-compat/05.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00717-compat/06.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00717-compat/07.jpg",
+        "https://ryota-sotoguchi.github.io/post/media/posts/00717-compat/08.jpg"
+      ]
     },
     {
       "key": "posts/L0046-manual",
